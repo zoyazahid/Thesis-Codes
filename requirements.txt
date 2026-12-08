@@ -1,0 +1,5 @@
+# Pipeline B (co-regulation lane and screening features): see pipeline_B/requirements.txt for pinned versions
+-r pipeline_B/requirements.txt
+# Pipeline B+ (base-paper hierarchical model)
+torch>=2.2
+# Diagrams (optional): Graphviz "dot" must be installed on the system, e.g. apt-get install graphviz

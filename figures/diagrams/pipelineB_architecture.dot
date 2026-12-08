@@ -1,0 +1,24 @@
+digraph PB {
+  graph [fontname="Liberation Serif", fontsize=13, nodesep=0.28, ranksep=0.32, dpi=220, pad=0.12, newrank=true, compound=true];
+  node  [shape=box, style="rounded,filled", fontname="Liberation Serif", fontsize=11.5, penwidth=1.4, margin="0.12,0.06"];
+  edge  [color="black", penwidth=1.3, arrowsize=0.75, fontname="Liberation Serif", fontsize=10];
+  subgraph cluster_co { label=<<B>Co-regulation lane (C1–C4) · primary contribution</B>>; labeljust="l"; style="rounded"; color="black"; penwidth=1.6;
+    ge [label=<<B>GoEmotions</B><BR/>58k comments · 28 labels<BR/>official train / val / test>, fillcolor="white", color="black"];
+    ed [label=<<B>EmpatheticDialogues</B><BR/>real user turns + human replies<BR/>2 × 128 test conversations>, fillcolor="white", color="black"];
+    c1 [label=<<B>C1 · Emotion recognition</B><BR/>RoBERTa-GoEmotions<BR/>per-label thresholds (validation split)>, fillcolor="white", color="black"];
+    c2 [label=<<B>C2 · Six-dimensional emotional state (6DE)</B><BR/>28 labels → 6 dimensions · regulation gap<BR/>validated against human labels (79.5%)>, fillcolor="white", color="black"];
+    c3 [label=<<B>C3 · LLM co-pilot</B><BR/>Meta-Llama-3-8B-Instruct (4-bit NF4, greedy)<BR/>prompt ± 6DE state · RAG top-3 of 20 strategies · optional LoRA>, fillcolor="white", color="black"];
+    c4 [label=<<B>C4 · Evaluation</B><BR/>blinded judge (Qwen2.5-7B): empathy, alignment, relevance, safety<BR/>BERTScore vs human reply · toxicity · Wilcoxon + Holm · bootstrap CI>, fillcolor="white", color="black"];
+    ge -> c1 [label=" train / tune "]; ed -> c1 [label=" user turn "]; c1 -> c2 -> c3 -> c4; ed -> c4 [label=" human reply ", style=dashed];
+  }
+  subgraph cluster_dep { label=<<B>Depression screening lane (C5)</B>>; labeljust="l"; style="rounded"; color="black"; penwidth=1.6;
+    dw [label=<<B>DAIC-WOZ transcripts</B><BR/>participant turns only (no interviewer text)<BR/>official split: 107 train · 35 dev · 47 test>, fillcolor="white", color="black"];
+    r1 [label=<<B>Sentence embeddings</B><BR/>all-mpnet-base-v2 · session mean>, fillcolor="white", color="black"];
+    r2 [label=<<B>Ridge regression (R)</B><BR/>scaling + PCA(32) inside folds · α = 10>, fillcolor="white", color="black"];
+    h1 [label=<<B>Turn encoder</B><BR/>all-distilroberta-v1 · mean pooling>, fillcolor="white", color="black"];
+    h2 [label=<<B>Hierarchical model (H)</B><BR/>BiLSTM + attention → 8 PHQ-8 items<BR/>base paper: Milintsevich et al. (2023)>, fillcolor="white", color="black"];
+    bp [label=<<B>Pipeline B estimate = (R + H) / 2</B><BR/>depressed if estimate ≥ 10>, fillcolor="white", color="black"];
+    ev [label=<<B>Evaluation</B><BR/>official test (5 seeds) · bootstrap 95% CI<BR/>participant-level 5-fold CV>, fillcolor="white", color="black"];
+    dw -> r1 -> r2 -> bp; dw -> h1 -> h2 -> bp; bp -> ev;
+  }
+}

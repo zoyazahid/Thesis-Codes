@@ -1,0 +1,11 @@
+{
+  "n_train": 4000,
+  "n_val": 300,
+  "val_loss_before": 4.773018824426751,
+  "steps_planned": 250,
+  "steps_done": 250,
+  "train_minutes": 17.6,
+  "train_loss_last": 1.7726756155490875,
+  "val_loss_after": 1.8370237162238674,
+  "gpu": "NVIDIA L4"
+}

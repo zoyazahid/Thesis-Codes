@@ -1,0 +1,19 @@
+digraph G {
+  graph [fontname="Liberation Serif", fontsize=13, nodesep=0.28, ranksep=0.32, dpi=220, pad=0.12, newrank=true, compound=true];
+  node  [shape=box, style="rounded,filled", fontname="Liberation Serif", fontsize=11.5, penwidth=1.4, margin="0.12,0.06"];
+  edge  [color="black", penwidth=1.3, arrowsize=0.75, fontname="Liberation Serif", fontsize=10];
+  start [label=<<B>Research problem</B><BR/>Can an LLM co-pilot use a validated emotional state to support co-regulation,<BR/>and how well can depression be screened from interview text without leakage?>, fillcolor="white", color="black"];
+  lit [label=<<B>Literature review and peer-reviewed base papers</B><BR/>Sharma et al. 2023 (Nat. Mach. Intell.) · Hamza-Cherif &amp; Settouti 2026 (Bioengineering)<BR/>Milintsevich et al. 2023 (Brain Informatics)>, fillcolor="white", color="black"];
+  data [label=<<B>Datasets</B><BR/>DAIC-WOZ (licensed, USC ICT) · GoEmotions · EmpatheticDialogues>, fillcolor="white", color="black"];
+  subgraph cluster_a { label=<<B>Phase 1 · Pipeline A</B>>; labeljust="l"; style="rounded,dashed"; color="black";
+    pa [label=<<B>Emotion + facial-AU fusion · SMOTE · voting ensemble</B><BR/>LoRA / 8-bit LoRA / 4-bit QLoRA fine-tuning of Llama-3-8B<BR/>three co-regulation prompting strategies>, fillcolor="white", color="black"];
+    ra [label=<<B>Reported results</B><BR/>depression F1 0.82 (CV) · BERTScore ≈ 0.78>, fillcolor="white", color="black"]; pa -> ra; }
+  audit [label=<<B>Audit of Pipeline A</B><BR/>SMOTE before CV · repeated validation pairs · template-based metric<BR/>corrected F1 = 0.475>, fillcolor="white", color="black"];
+  subgraph cluster_b { label=<<B>Phase 2 · Pipeline B</B>>; labeljust="l"; style="rounded,dashed"; color="black";
+    co [label=<<B>Co-regulation lane C1–C4</B><BR/>emotion recognition → 6DE → LLM co-pilot<BR/>2 controlled experiments × 128 conversations<BR/>(Experiment 2 pre-registered)>, fillcolor="white", color="black"];
+    dep [label=<<B>Screening lane C5 (final model)</B><BR/>Ridge on sentence embeddings (R)<BR/>+ base-paper hierarchical model (H)<BR/>final estimate = (R + H) / 2, depressed if ≥ 10>, fillcolor="white", color="black"]; }
+  eval [label=<<B>Evaluation</B><BR/>blinded LLM judge · BERTScore vs human reply · toxicity · Wilcoxon + Holm<BR/>official held-out test (47) · 5 seeds · bootstrap 95% CI · participant-level 5-fold CV>, fillcolor="white", color="black"];
+  comp [label=<<B>Comparison with previous peer-reviewed studies</B> (Section 4.3)>, fillcolor="white", color="black"];
+  end [label=<<B>Conclusions and future work</B>>, fillcolor="white", color="black"];
+  start -> lit -> data -> pa; ra -> audit; audit -> co; audit -> dep; co -> eval; dep -> eval; eval -> comp -> end;
+}

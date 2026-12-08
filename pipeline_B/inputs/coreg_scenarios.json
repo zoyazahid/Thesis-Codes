@@ -1,0 +1,2818 @@
+[
+ {
+  "id": 0,
+  "ed_emotion": "afraid",
+  "situation": "I am Junior Manager and one night I have to stay at office for whole night as I was having excessive work that day. So, everyone in the office left and I was all alone in the office. There was pin drop silence there and even I can hear the ticking of the clock. Even a single noise scared me that time.",
+  "user": "I stayed alone at night in a office due to excessive work and was much scared.",
+  "human_reply": "Just you. No security?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.0,
+   "fear": 1.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "fear",
+  "gap": 1.9,
+  "rag": [
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Psychoeducation: explaining the neuroscience of emotions reduces shame and normalizes them."
+  ]
+ },
+ {
+  "id": 1,
+  "ed_emotion": "afraid",
+  "situation": "There was a dog outside my house the other night just howling at my window. I don't own a dog and I'm on my own 3 acres of land.",
+  "user": "I heard this god awful howling the other night at like 2am right outside my window",
+  "human_reply": "that sounds spooky",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.0,
+   "fear": 0.3813,
+   "anger": 0.6187,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "anger",
+  "gap": 1.8,
+  "rag": [
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Psychoeducation: explaining the neuroscience of emotions reduces shame and normalizes them."
+  ]
+ },
+ {
+  "id": 2,
+  "ed_emotion": "afraid",
+  "situation": "I was afraid when I saw that horror film in the theater",
+  "user": "I was afraid when I saw that horror film in the theater",
+  "human_reply": "Which film was it?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.0,
+   "fear": 1.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "fear",
+  "gap": 1.9,
+  "rag": [
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Psychoeducation: explaining the neuroscience of emotions reduces shame and normalizes them."
+  ]
+ },
+ {
+  "id": 3,
+  "ed_emotion": "afraid",
+  "situation": "A big wind storm blew through my town and knocked over trees.  I looked outside and saw one of the trees in my yard was uprooted.  I worried that at any moment I'd hear the crash of a tree or branch on my room, or the sound of breaking glass.",
+  "user": "A big wind storm blew through town and uprooted one of the trees in my yard.",
+  "human_reply": "Yikes! Was anything damaged?",
+  "six_de": {
+   "sad": 1.0,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "sad",
+  "gap": 1.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend."
+  ]
+ },
+ {
+  "id": 4,
+  "ed_emotion": "angry",
+  "situation": "My neighbors dogs keep barking, and my daughter is asleep. I'm afraid they are going to wake her up!",
+  "user": "My neighbors dog are barking so loud and my daughter is asleep!",
+  "human_reply": "Ugh that's so annoying. What are they even barking at?",
+  "six_de": {
+   "sad": 0.4809,
+   "happy": 0.0,
+   "fear": 0.5191,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "fear",
+  "gap": 1.7,
+  "rag": [
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Psychoeducation: explaining the neuroscience of emotions reduces shame and normalizes them."
+  ]
+ },
+ {
+  "id": 5,
+  "ed_emotion": "angry",
+  "situation": "My dog keeps having accidents in the house ever since we got another dog. I keep taking her outside to!",
+  "user": "My dog keeps having accidents in the house! I'm getting fustrated.",
+  "human_reply": "It could be a medical problem. Make sure its checked out.",
+  "six_de": {
+   "sad": 1.0,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "sad",
+  "gap": 1.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend."
+  ]
+ },
+ {
+  "id": 6,
+  "ed_emotion": "angry",
+  "situation": "i hate when my sister snores at night she never lets me sleep, but i know it is not her fault i just get really angry",
+  "user": "My sister snores really hard every night it is getting really anoying",
+  "human_reply": "Have you ever woke her up and told her to stop?",
+  "six_de": {
+   "sad": 0.8518,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.1482,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "sad",
+  "gap": 1.7,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend."
+  ]
+ },
+ {
+  "id": 7,
+  "ed_emotion": "angry",
+  "situation": "My upstairs neighbor gets up at 3am for work. Instead of preparing the night before she does everything in the am. I am so tired of being woken up!",
+  "user": "If my upstairs neighbor wakes me at 3am again I think I'll explode! I get that she has to go to work, but why not get organized the night before for goodness sake?!",
+  "human_reply": "I know the feeling.",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 1.0,
+   "love": 0.0
+  },
+  "dominant": "surprise",
+  "gap": 1.8,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Mindfulness: encourage noticing the present moment without judgment or self-criticism.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 8,
+  "ed_emotion": "annoyed",
+  "situation": "It drove me up the wall this morning when I realized I ran out of coffee filters without getting more at the grocery store the other day. I can't believe I forgot to check!",
+  "user": "Let me tell you something. Always check before you go grocery shopping to see if you need to pick up coffee filters. Few things worse than having to go without your morning coffee because you forgot!",
+  "human_reply": "that is very true",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 1.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "anger",
+  "gap": 1.9,
+  "rag": [
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Psychoeducation: explaining the neuroscience of emotions reduces shame and normalizes them."
+  ]
+ },
+ {
+  "id": 9,
+  "ed_emotion": "annoyed",
+  "situation": "I get annoyed when adults don't seem to be able to clean up after themselves -- especially at work! Who do they think will clean up after them?!",
+  "user": "So when adults don't clean up after themselves in a business environment -- what is that ?! Why do they think a \"mommy\" will come along to clean up after them?!",
+  "human_reply": "LOL! This is perfect timing because I had the \" You are an adult not a child\" conversation with my girlfriend not too long ago. I had left popsicle wrapper on the night stand and it got sticky. I argued if you are willing to date someone who likes to eat Popsicles in bed, then you have to deal with the consequences.",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 1.0,
+   "love": 0.0
+  },
+  "dominant": "surprise",
+  "gap": 1.8,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Mindfulness: encourage noticing the present moment without judgment or self-criticism.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 10,
+  "ed_emotion": "annoyed",
+  "situation": "annoyed: i'm the only one who cares about paying bills",
+  "user": "I'm the only one who cares about paying bills. It's very frustrating",
+  "human_reply": "I feel you, I'm in the same boat.  Are you in a two income household?",
+  "six_de": {
+   "sad": 0.0786,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.9214,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "anger",
+  "gap": 1.7428,
+  "rag": [
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Psychoeducation: explaining the neuroscience of emotions reduces shame and normalizes them."
+  ]
+ },
+ {
+  "id": 11,
+  "ed_emotion": "annoyed",
+  "situation": "I was at the grocery store today and had to wait in line for 15 minutes/ Theres was only one cashier. I cant belive the store didnt have more employees working.",
+  "user": "I had to wait in line for 15 minutes at the store today. There was only one poor cashier working.",
+  "human_reply": "That must of been a pain! I hate waiting in lines for cashiers, they are so slow sometimes.",
+  "six_de": {
+   "sad": 1.0,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "sad",
+  "gap": 1.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend."
+  ]
+ },
+ {
+  "id": 12,
+  "ed_emotion": "anticipating",
+  "situation": "So my sister is getting married in a few months. My whole family is so excited!",
+  "user": "So my sister is getting married in a few weeks.",
+  "human_reply": "Congratulations! I bet she is excited and hopefully you are excited for her.",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 1.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 13,
+  "ed_emotion": "anticipating",
+  "situation": "This weekend the family is going to go swimming at the lake, might rent a boat, looking forward to it.",
+  "user": "I'm gonna take the family out to the lake this weekend, we might rent a boat.",
+  "human_reply": "That sounds like a great way to spend the weekend.  What type of boat are you thinking about renting?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.4706,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.5294
+  },
+  "dominant": "love",
+  "gap": 0.8588,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 14,
+  "ed_emotion": "anticipating",
+  "situation": "This week is the last week for this semester of my college courses. I can't stand having to wait to see the final grades!",
+  "user": "This week was the last one for this semester of my college courses",
+  "human_reply": "That is awesome, what degree are you working towards?",
+  "six_de": {
+   "sad": 0.4717,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.5283,
+   "love": 0.0
+  },
+  "dominant": "surprise",
+  "gap": 1.6,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Mindfulness: encourage noticing the present moment without judgment or self-criticism.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 15,
+  "ed_emotion": "anticipating",
+  "situation": "We are moving soon and I'm so ready for this move. It's going to be a whole new adventure.",
+  "user": "We are moving. I'm so pumped for new adventures.",
+  "human_reply": "Congrats! That's exciting. Is the new place far from your current home?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.8862,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.1138
+  },
+  "dominant": "happy",
+  "gap": 0.6,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 16,
+  "ed_emotion": "anxious",
+  "situation": "One time I had been to a job interview. I was told that I would hear back in a week. I could not wait to find out if I got the job",
+  "user": "I just had a job interview and I'm waiting to hear if I got the job.",
+  "human_reply": "Congratulations. I hope you get it?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.4038,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.2698,
+   "love": 0.3265
+  },
+  "dominant": "happy",
+  "gap": 0.7925,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 17,
+  "ed_emotion": "anxious",
+  "situation": "I had a video job interview.",
+  "user": "I had a video job interview. That was a new experience.",
+  "human_reply": "I've done one of those before. They are pretty cool. Do you think you will get the job?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 1.0,
+   "love": 0.0
+  },
+  "dominant": "surprise",
+  "gap": 1.8,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Mindfulness: encourage noticing the present moment without judgment or self-criticism.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 18,
+  "ed_emotion": "anxious",
+  "situation": "I am on a new diet for my Lupus and it is critical that this work b/c the next steps to take care of my Lupus are very powerful drugs that I don't want to take",
+  "user": "I have Lupus and it is getting worse.  I asked my doctor for a chance to try a new diet I found that is suppose to help me with it.",
+  "human_reply": "Oh dear, that must be difficult. Are there medications to take that will help?",
+  "six_de": {
+   "sad": 0.301,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.699,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "anger",
+  "gap": 1.7,
+  "rag": [
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Psychoeducation: explaining the neuroscience of emotions reduces shame and normalizes them."
+  ]
+ },
+ {
+  "id": 19,
+  "ed_emotion": "anxious",
+  "situation": "I'm starting a new job next week, and I am super nervous.",
+  "user": "I'm starting a new job next week, and while I am excited, I am also very nervous!",
+  "human_reply": "Congratulations!  Don't be too nervous!  You must have done something right to get the job in the first place!",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.4404,
+   "fear": 0.5596,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "fear",
+  "gap": 1.0192,
+  "rag": [
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Psychoeducation: explaining the neuroscience of emotions reduces shame and normalizes them."
+  ]
+ },
+ {
+  "id": 20,
+  "ed_emotion": "apprehensive",
+  "situation": "The first time I got a tattoo I was worried about pain and blood. I faint pretty easily at the sight of my own blood, and at the time had a low pain threshold. It worked out alright in the end!",
+  "user": "I can't even begin to tell you how nervous I was about my first tattoo.",
+  "human_reply": "I can understand the anxiety. Its a whole new different experience for first timers!",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.0,
+   "fear": 0.882,
+   "anger": 0.0,
+   "surprise": 0.118,
+   "love": 0.0
+  },
+  "dominant": "fear",
+  "gap": 1.7,
+  "rag": [
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Psychoeducation: explaining the neuroscience of emotions reduces shame and normalizes them."
+  ]
+ },
+ {
+  "id": 21,
+  "ed_emotion": "apprehensive",
+  "situation": "When I was little, haunted houses would scare me silly. Recently, a friend of mine suggested we go to one with a group. It was supposed to be very terrifying and hands on.",
+  "user": "I was always terrified of haunted houses when I was little.",
+  "human_reply": "Me too! the first one I ever went to traumatized me.",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.0,
+   "fear": 1.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "fear",
+  "gap": 1.9,
+  "rag": [
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Psychoeducation: explaining the neuroscience of emotions reduces shame and normalizes them."
+  ]
+ },
+ {
+  "id": 22,
+  "ed_emotion": "apprehensive",
+  "situation": "I went to the dentist for the first time in five years recently. I had a toothache and wanted to get it looked at",
+  "user": "I hadn't been to the dentist in five years but made an appointment recently because of a toothache",
+  "human_reply": "What happened?",
+  "six_de": {
+   "sad": 1.0,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "sad",
+  "gap": 1.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend."
+  ]
+ },
+ {
+  "id": 23,
+  "ed_emotion": "apprehensive",
+  "situation": "I have to go to a big gathering and make a speech. I don't really know the people and not sure how I will be received.",
+  "user": "I have a big speech to give.",
+  "human_reply": "Are you nervous?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.1775,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.8225
+  },
+  "dominant": "love",
+  "gap": 1.445,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 24,
+  "ed_emotion": "ashamed",
+  "situation": "I am very ashamed in my family",
+  "user": "I am very ashamed in my family",
+  "human_reply": "I am really sorry to hear that.  Why are you ashamed?",
+  "six_de": {
+   "sad": 0.9351,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0649,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "sad",
+  "gap": 1.7,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend."
+  ]
+ },
+ {
+  "id": 25,
+  "ed_emotion": "ashamed",
+  "situation": "My house is a mess and I've got people coming over later this evening.",
+  "user": "My house is a mess and I've got people coming over later on this evening.",
+  "human_reply": "That can be overwhelming. Are you going to be cleaning all day then?",
+  "six_de": {
+   "sad": 0.419,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.581,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "anger",
+  "gap": 1.7,
+  "rag": [
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Psychoeducation: explaining the neuroscience of emotions reduces shame and normalizes them."
+  ]
+ },
+ {
+  "id": 26,
+  "ed_emotion": "ashamed",
+  "situation": "I ate all of the candy we had in the house one night. I felt so bad afterwards but it was so great in the moment",
+  "user": "The other night I was just craving candy. I ate up all that we had!",
+  "human_reply": "Oh, wow. Its like that sometimes. You have to give into your sweet tooth.",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.2528,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.7472
+  },
+  "dominant": "love",
+  "gap": 1.2944,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 27,
+  "ed_emotion": "ashamed",
+  "situation": "I sat in my kitchen eating an entire cake to myself in the middle of the night. I felt so wrong but so great!",
+  "user": "The other night I wanted cake when I woke up in the middle of the night",
+  "human_reply": "Oh I get those midnight cravings all the time!",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.0634,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.9366
+  },
+  "dominant": "love",
+  "gap": 1.6732,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 28,
+  "ed_emotion": "caring",
+  "situation": "An old man (appearing drunk at first) stopped me on the street, saying he was stranded and needed to go home. I got him a cab and gave the driver $20 to take him home.",
+  "user": "You never know what someone else is going through, and looks can be deceiving. Like this old man that seemed like any other drunk.",
+  "human_reply": "Yeah you can judge someone like that",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.2984,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.7016,
+   "love": 0.0
+  },
+  "dominant": "surprise",
+  "gap": 1.2032,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Mindfulness: encourage noticing the present moment without judgment or self-criticism.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 29,
+  "ed_emotion": "caring",
+  "situation": "I really love dogs they are a great company when you are sad and about all the time, i love my puppy i got",
+  "user": "I love dogs very much they are always great companions",
+  "human_reply": "I also love dogs.",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.2567,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.7433
+  },
+  "dominant": "love",
+  "gap": 1.2866,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 30,
+  "ed_emotion": "caring",
+  "situation": "While out walking in a Boston suburb, we heard some animal cries. It turned out to be a baby kitten (very young) in a window well, with not identifying information. We took it home and adopted it.",
+  "user": "I was out for a walk one night in a suburb of Boston when we heard the cries of a young animal. It was a baby kitten, with no collar, in a window well.",
+  "human_reply": "Poor thing! What did you do?   Did you take it home with you?",
+  "six_de": {
+   "sad": 0.3389,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.6611,
+   "love": 0.0
+  },
+  "dominant": "surprise",
+  "gap": 1.6,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Mindfulness: encourage noticing the present moment without judgment or self-criticism.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 31,
+  "ed_emotion": "caring",
+  "situation": "my friend's baby hurt himself yesterday i was trying to cheer him up",
+  "user": "so my friend's baby fell down and scraped his knee yesterday and i was trying so hard to cheer him up",
+  "human_reply": "That is nice of you. What did you do?",
+  "six_de": {
+   "sad": 0.8006,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.1994
+  },
+  "dominant": "sad",
+  "gap": 1.6,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend."
+  ]
+ },
+ {
+  "id": 32,
+  "ed_emotion": "confident",
+  "situation": "I feel very self assured after challenging my comfort zone",
+  "user": "When I do things that are challenging I feel more self-reliant. I recently tried taking an ice bath",
+  "human_reply": "Oh man! thats impressive, those baths are rough.",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.7363,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.2637,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.6,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 33,
+  "ed_emotion": "confident",
+  "situation": "The last time I went into a job interview, I knew as soon as I walked out that I would be getting a job offer. I felt I did really well.",
+  "user": "The last time I went into a job interview, I knew as soon as I walked out that I would be getting a job offer. I felt I did really well.",
+  "human_reply": "That is great! It's so awesome to feel confident after an interview!",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 1.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 34,
+  "ed_emotion": "confident",
+  "situation": "I played volley ball in middle and high school, so we signed my two daughters up to play. When we went to the first practice, the coach said it was her first time coaching, so she asked if I could help some. It was an honor to help coach them, and I enjoyed it because I miss playing.",
+  "user": "I was the captain of the volley ball team in middle school and high school, so I signed my daughters up to play. since they had an interest in it too. When we got the practice on the first day, the coach said that it was her first year coaching and she asked me if I would help a little.",
+  "human_reply": "Oh thats awesome, im sure you were excited to help",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.8839,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.1161,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.6,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 35,
+  "ed_emotion": "confident",
+  "situation": "One time I bought a new dress. It looked really good on me and I couldn't wait to wear it to the party that weekend.",
+  "user": "I just bought a new dress and I can't wait to wear it this weekend.",
+  "human_reply": "I love buying new clothes! Where do you think you'll wear it to?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.9334,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0666,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.6668,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 36,
+  "ed_emotion": "content",
+  "situation": "Everyday I go to a job I enjoy and come home to a wife I love. My life is in a good spot right now.",
+  "user": "I'm happily married and employed, life is in a pretty good spot right now.",
+  "human_reply": "That is awesome, having a significant other and a good job can make a huge difference!",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 1.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 37,
+  "ed_emotion": "content",
+  "situation": "My wife made me pancakes for breakfast. I have a full belly and feel rather happy now.",
+  "user": "My wife made me pancakes for breakfast. I have a full belly and feel rather happy now.",
+  "human_reply": "Yum!!! I love pancakes. Is it your favorite food too?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 1.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 38,
+  "ed_emotion": "content",
+  "situation": "Now that I'm older, I am very happy with the way things are in my life. I am happy with a regular routine and just got married to my best friend. We like things very low key.",
+  "user": "I recently got married to my best friend. We are older now and are happy with things being low key and staying on a routine.",
+  "human_reply": "That is great! You are lucky!",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.9323,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0677
+  },
+  "dominant": "happy",
+  "gap": 0.6646,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 39,
+  "ed_emotion": "content",
+  "situation": "There was an event that I had a social obligation to attend and I was not looking forward to it. The day of, it rained out and I sat with my girlfriend watching the rain for hours.",
+  "user": "You know how sometimes things don't go as planned, but it feels like they turn out better in the end?",
+  "human_reply": "Yes, some people call it fate.",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.2312,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.7688,
+   "love": 0.0
+  },
+  "dominant": "surprise",
+  "gap": 1.3376,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Mindfulness: encourage noticing the present moment without judgment or self-criticism.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 40,
+  "ed_emotion": "devastated",
+  "situation": "When i lost my dog of 12 years i was absolutely devastated.",
+  "user": "When i lost my dog of 12 years i was devastated...",
+  "human_reply": "I know how you feel! Our dog of 8 years past away last week spring. It can be so hard",
+  "six_de": {
+   "sad": 1.0,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "sad",
+  "gap": 1.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend."
+  ]
+ },
+ {
+  "id": 41,
+  "ed_emotion": "devastated",
+  "situation": "One time my dog got run over by a car. He had been playing outside with my brother and his friends.",
+  "user": "My dog got hit by a car.",
+  "human_reply": "Really? I'm so sorry to hear that",
+  "six_de": {
+   "sad": 1.0,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "sad",
+  "gap": 1.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend."
+  ]
+ },
+ {
+  "id": 42,
+  "ed_emotion": "devastated",
+  "situation": "I was so upset when I failed my math test, I was only 1 percent off!",
+  "user": "I was one percent off from passing my math test, I was devastated.",
+  "human_reply": "Oh my, so close! But you can try better next time.",
+  "six_de": {
+   "sad": 1.0,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "sad",
+  "gap": 1.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend."
+  ]
+ },
+ {
+  "id": 43,
+  "ed_emotion": "devastated",
+  "situation": "My father was recently put close to his death bed. Fortunately he is alive, but his recent health issues have been devastating.",
+  "user": "My father almost died. His recent health problems have been devastating.",
+  "human_reply": "That's so sad, I hope you've gotten over it.",
+  "six_de": {
+   "sad": 1.0,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "sad",
+  "gap": 1.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend."
+  ]
+ },
+ {
+  "id": 44,
+  "ed_emotion": "disappointed",
+  "situation": "My parents are going to a tea room for their anniversary.  I wanted to go with them but when I called the restaurant they said they could not accommodate my special diet. I was so disappointed.",
+  "user": "My parents are going to a tea room for their anniversary.",
+  "human_reply": "Did you plan the anniversary?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 1.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 45,
+  "ed_emotion": "disappointed",
+  "situation": "was lied to about moving in to our own place",
+  "user": "For 8 months we were led to believe we would move in to our own place. Lies",
+  "human_reply": "I'm sorry to hear that. It sounds very rough. What happened to it?",
+  "six_de": {
+   "sad": 0.6594,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.3406,
+   "love": 0.0
+  },
+  "dominant": "sad",
+  "gap": 1.6,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend."
+  ]
+ },
+ {
+  "id": 46,
+  "ed_emotion": "disappointed",
+  "situation": "I have been on my son to start taking a more active role everyday life stuff like mainting a sleep scedule.  After weeks of pushing the issue he still hasn't done so.",
+  "user": "I have been trying to get my oldest son to be more responsible.  I started out small by asking him to adopt a good sleep schedule.  After several weeks he still hasn't.",
+  "human_reply": "Oh no. Is he responsible with school or a job?",
+  "six_de": {
+   "sad": 0.1431,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.8569
+  },
+  "dominant": "love",
+  "gap": 1.6,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 47,
+  "ed_emotion": "disappointed",
+  "situation": "I had planned a trip to Florida to see some old friends and go canoeing on the river. At the last minute (a day before) the people riding with me had to cancel, and I was forced to cancel the trip.",
+  "user": "I hate it when plans fall through. I really wanted to spend my time on the water this last weekend.",
+  "human_reply": "i hate that too, what were you going to do?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.7415,
+   "surprise": 0.0,
+   "love": 0.2585
+  },
+  "dominant": "anger",
+  "gap": 1.7,
+  "rag": [
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Psychoeducation: explaining the neuroscience of emotions reduces shame and normalizes them."
+  ]
+ },
+ {
+  "id": 48,
+  "ed_emotion": "disgusted",
+  "situation": "i was eating at a really fancy restaurant and found a little ball of hair in my food i was really disgusted",
+  "user": "i found a little ball of hair when i was eating at a fancy restaurant",
+  "human_reply": "Awful! did you complaint?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.4627,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.5373,
+   "love": 0.0
+  },
+  "dominant": "surprise",
+  "gap": 0.8746,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Mindfulness: encourage noticing the present moment without judgment or self-criticism.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 49,
+  "ed_emotion": "disgusted",
+  "situation": "My cousin recently sent me a video she'd taken with her phone, It was a tour of my home village. What I saw horrified me and made me sick - they've built all manner of hideous buildings in really prominent places!",
+  "user": "My cousin recently sent me a video from her phone of my home village. What I saw made me mad and sad!",
+  "human_reply": "Where is your home village?",
+  "six_de": {
+   "sad": 1.0,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "sad",
+  "gap": 1.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend."
+  ]
+ },
+ {
+  "id": 50,
+  "ed_emotion": "disgusted",
+  "situation": "I found a rabbit that had been shot by someone in my yard.",
+  "user": "I found a rabbit that had been shot by someone in my yard",
+  "human_reply": "That is terrible.  Was it dead or just injured?",
+  "six_de": {
+   "sad": 0.8519,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.1481,
+   "love": 0.0
+  },
+  "dominant": "sad",
+  "gap": 1.6,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend."
+  ]
+ },
+ {
+  "id": 51,
+  "ed_emotion": "disgusted",
+  "situation": "My cat was playing with a toy and decided to bring it to me. It was a dead mouse!",
+  "user": "My cat was playing last nigh and brought it to me.",
+  "human_reply": "That sounds like fun. what did it bring to you?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.7187,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.2813,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.6,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 52,
+  "ed_emotion": "embarrassed",
+  "situation": "I had to do a talk and tried to tell an amusing story to break the ice.  It apparently wasn't amusing in the slightest and everyone just stared at me.",
+  "user": "I was doing a presentation for work, and tried to tell a story about something kind of related to break the ice.  No one laughed or even really cracked a smile, so it put me off for the rest of the presentation.",
+  "human_reply": "That is no fun, you always hope that first one hits so they are more receptive the rest of the time",
+  "six_de": {
+   "sad": 0.4217,
+   "happy": 0.5783,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.6434,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 53,
+  "ed_emotion": "embarrassed",
+  "situation": "I was talking to a friend of mine who is from England about our president",
+  "user": "I was talking to a British friend of mine and trying to explain why our president feels compelled to tweet",
+  "human_reply": "I am sure that was an interesting conversation.  What did your friend think?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 1.0,
+   "love": 0.0
+  },
+  "dominant": "surprise",
+  "gap": 1.8,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Mindfulness: encourage noticing the present moment without judgment or self-criticism.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 54,
+  "ed_emotion": "embarrassed",
+  "situation": "Last week I had Thai food for lunch, and it didn't sit well with my stomach. I had some explosive issues later in the day at work, and the bathroom was near all of my coworkers' cubicles. Needless to say, the stench ended the workday a little early.",
+  "user": "Last week I had Thai food for lunch, and it didn't sit well with my stomach. I had some explosive issues later in the day at work, and the bathroom was near all of my coworkers' cubicles. Needless to say, the stench ended the workday a little early.",
+  "human_reply": "Oh wow, I have heard that can happen with that food",
+  "six_de": {
+   "sad": 0.5459,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.4541,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "sad",
+  "gap": 1.7,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend."
+  ]
+ },
+ {
+  "id": 55,
+  "ed_emotion": "embarrassed",
+  "situation": "In highschool, I drank too much and fell asleep at a party. I passed out in front of the door and everybody coming and going had to step over me.",
+  "user": "Not all of my high-school memories are fond ones. Like the time I drank too much and passed out at a party.",
+  "human_reply": "How old were you?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.5913,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.4087,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.6174,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 56,
+  "ed_emotion": "excited",
+  "situation": "I entered a competition to win a PS4. I was told I was in the last 3 to win!",
+  "user": "I have a huge chance to win a PS4!",
+  "human_reply": "Wow, please make it real.",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.7166,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.2834
+  },
+  "dominant": "happy",
+  "gap": 0.6,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 57,
+  "ed_emotion": "excited",
+  "situation": "I am very worked up about completing my doctoral thesis and defending it this year.",
+  "user": "I have a ton of work to complete to earn my degree this year.",
+  "human_reply": "Well good luck with that!",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.2742,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.7258
+  },
+  "dominant": "love",
+  "gap": 1.2516,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 58,
+  "ed_emotion": "excited",
+  "situation": "Getting pregnant",
+  "user": "One of the scariest, yet happiest experiences in my life was finding out that I was going to have a baby.",
+  "human_reply": "Oh I can relate to that especially if you are not prepared for it, it can get really scary",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.4184,
+   "fear": 0.5816,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "fear",
+  "gap": 1.0632,
+  "rag": [
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Psychoeducation: explaining the neuroscience of emotions reduces shame and normalizes them."
+  ]
+ },
+ {
+  "id": 59,
+  "ed_emotion": "excited",
+  "situation": "My partner surprised me with a trip to Hawaii this year! I could not be more elated.",
+  "user": "So my partner gave me the biggest surprise this week.",
+  "human_reply": "what did they do?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.0654,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.9346,
+   "love": 0.0
+  },
+  "dominant": "surprise",
+  "gap": 1.6692,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Mindfulness: encourage noticing the present moment without judgment or self-criticism.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 60,
+  "ed_emotion": "faithful",
+  "situation": "I found out that my best friend was lying to her husband but I kept her secret.",
+  "user": "I am feeling a bit guilty about keeping a secret for my friend.",
+  "human_reply": "Oh no. Why are you keeping the secret?",
+  "six_de": {
+   "sad": 1.0,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "sad",
+  "gap": 1.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend."
+  ]
+ },
+ {
+  "id": 61,
+  "ed_emotion": "faithful",
+  "situation": "I believe in a marriage that you are equal. In order to be equal you have to be honest and respectful to each other.",
+  "user": "I check in with my partner to see if we are okay. I ask him if there is anything that we can work on to make the relationship better.",
+  "human_reply": "okey no problem",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 1.0
+  },
+  "dominant": "love",
+  "gap": 1.8,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 62,
+  "ed_emotion": "faithful",
+  "situation": "i can never cheat on my girlfriend.. this one time a super hot girl was so close to breaking me, but i held strong",
+  "user": "i feel like my girlfriend and i are soulmates.. i can never cheat on her",
+  "human_reply": "thats really good of you. she is a lucky gal",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.2167,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.7833
+  },
+  "dominant": "love",
+  "gap": 1.3666,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 63,
+  "ed_emotion": "faithful",
+  "situation": "I was at a get together recently and a friend's husband was flirting with me. I made it very clear to him that I am happy in my marriage and not interested.",
+  "user": "I was at a get together recently and a friend's husband was flirting with me.",
+  "human_reply": "i feel bad for your friend. did you tell her?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.2996,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.7004
+  },
+  "dominant": "love",
+  "gap": 1.2008,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 64,
+  "ed_emotion": "furious",
+  "situation": "i was so angry when i found out my girlfriend kissed a friend of mine. i felt like punching the wall",
+  "user": "i was so angry when i found out my girlfriend kissed a friend of mine",
+  "human_reply": "Oh, that's awful. What did you do? I would've dumped her and beat that dude's face in.",
+  "six_de": {
+   "sad": 0.1086,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.8914,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "anger",
+  "gap": 1.7,
+  "rag": [
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Psychoeducation: explaining the neuroscience of emotions reduces shame and normalizes them."
+  ]
+ },
+ {
+  "id": 65,
+  "ed_emotion": "furious",
+  "situation": "I can never get a good answer out of my wife where she wants to go eat and this past time it just rubbed me the wrong way. I got the standard \"I don't care\" then she didn't like where we went.",
+  "user": "it infuriates me that my wife expects me to read her mind where she wants to eat.",
+  "human_reply": "Women these days. I don't think i'll ever understand them.",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 1.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "anger",
+  "gap": 1.9,
+  "rag": [
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Psychoeducation: explaining the neuroscience of emotions reduces shame and normalizes them."
+  ]
+ },
+ {
+  "id": 66,
+  "ed_emotion": "furious",
+  "situation": "Not wanting someone to wear the same dress as me, I flew across the country to buy my prom dress. Well, turns out Becky STILL had to copy me! I can't believe she wore the same dress!",
+  "user": "I flew all the way to New York City to buy a designer dress for the prom.",
+  "human_reply": "You must be wealthy. I would love to visit NYC",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 1.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 67,
+  "ed_emotion": "furious",
+  "situation": "My daughter recently broke curfew by three hours!",
+  "user": "My daughter recently broke curfew by three hours!",
+  "human_reply": "that must've made you so furious",
+  "six_de": {
+   "sad": 1.0,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "sad",
+  "gap": 1.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend."
+  ]
+ },
+ {
+  "id": 68,
+  "ed_emotion": "grateful",
+  "situation": "I was grateful when I married my wife",
+  "user": "I was grateful when I married my wife",
+  "human_reply": "I bet.  I was the same way.  How did you guys meet?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 1.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 69,
+  "ed_emotion": "grateful",
+  "situation": "My dog had a medical emergency and I didn't have the money to cover it, so my parents loaned me some money until I got paid.",
+  "user": "My dog started looking really sick and in pain, but I didn't have the money to take him to an emergency vet, so I had to ask my parents for a loan until I got paid.",
+  "human_reply": "THat is stressful.  Are they ok?",
+  "six_de": {
+   "sad": 1.0,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "sad",
+  "gap": 1.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend."
+  ]
+ },
+ {
+  "id": 70,
+  "ed_emotion": "grateful",
+  "situation": "Parents took me out for birthday dinner",
+  "user": "So my parents took me out to dinner for my birthday tonight.",
+  "human_reply": "Happy Birthday!!!!  Did you have a nice time?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 1.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 71,
+  "ed_emotion": "grateful",
+  "situation": "There was a time a few years back where I was given a car. We only had one and needed a second and it was so helpful. I was blown away by someone's kindness.",
+  "user": "A few years ago, there was a time that I really needed a car. I had to go to school and my husband worked full time.",
+  "human_reply": "Did you not have a car? That's hard. I don't have one now and use Uber and Lyft all the time.",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.1084,
+   "love": 0.8916
+  },
+  "dominant": "love",
+  "gap": 1.6,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 72,
+  "ed_emotion": "guilty",
+  "situation": "I feel so bad when I think back to times that I yelled at my kids for no real good reason.",
+  "user": "I feel so bad when I think back to times that I got angry and yelled at my kids for no real good reason -- just a combination of the day's events and feeling irritated, really.",
+  "human_reply": "We get carried away with our emotions sometimes. Did you explain it to them?",
+  "six_de": {
+   "sad": 0.2653,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.7347,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "anger",
+  "gap": 1.7,
+  "rag": [
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Psychoeducation: explaining the neuroscience of emotions reduces shame and normalizes them."
+  ]
+ },
+ {
+  "id": 73,
+  "ed_emotion": "guilty",
+  "situation": "I was bowling and I accidentally used the person's ball next to me",
+  "user": "I was bowling last week and I accidentally used the person's custom ball that was next to me!",
+  "human_reply": "oh , how he reacted next",
+  "six_de": {
+   "sad": 0.178,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.822,
+   "love": 0.0
+  },
+  "dominant": "surprise",
+  "gap": 1.6,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Mindfulness: encourage noticing the present moment without judgment or self-criticism.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 74,
+  "ed_emotion": "guilty",
+  "situation": "Sometimes at night I wake up and eat extremely unhealthy food. I put peanut butter and Nutella on chocolate chip cookies.",
+  "user": "Sometimes I wake up at night and eat junk food.",
+  "human_reply": "I've never done that but i know plenty of people who do that. Its normal every know and again but don't turn it into a daily habit!",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.3824,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.6176,
+   "love": 0.0
+  },
+  "dominant": "surprise",
+  "gap": 1.0352,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Mindfulness: encourage noticing the present moment without judgment or self-criticism.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 75,
+  "ed_emotion": "guilty",
+  "situation": "One time I tricked my butler into thinking he had won millions of dollars in the lottery. He quit his job and insulted my family before discovering that my cousin and I had tricked him. Now he's homeless",
+  "user": "My cousin and I tricked my butler into thinking he won millions in the lottery. I feel so bad.",
+  "human_reply": "How long did he think he had won?",
+  "six_de": {
+   "sad": 1.0,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "sad",
+  "gap": 1.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend."
+  ]
+ },
+ {
+  "id": 76,
+  "ed_emotion": "hopeful",
+  "situation": "I am very hopeful to go on vacation this summer",
+  "user": "I hope that this summer I can go to Florida with my family",
+  "human_reply": "Wait, summers already over? Next summer?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.7752,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.2248
+  },
+  "dominant": "happy",
+  "gap": 0.6,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 77,
+  "ed_emotion": "hopeful",
+  "situation": "I just applied for graduate school! I feel good about my chances!",
+  "user": "I just applied for graduate school! I feel good about my chances!",
+  "human_reply": "I'm so proud of you! I'll pray for your success!",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 1.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 78,
+  "ed_emotion": "hopeful",
+  "situation": "I have a job interview tomorrow and I can not wait!",
+  "user": "You know sometimes when you just feel like you have to leave a job? Well, that time is now for me and I can not wait for my job interview this week.",
+  "human_reply": "Yeah I have had that experience. One was so bad I left before getting another job. Don't recommend doing that, lol.",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.6371,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.3629,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.6,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 79,
+  "ed_emotion": "hopeful",
+  "situation": "It has been raining a lot lately, I am really trusting the seal on our doors to keep the water out.",
+  "user": "It has been raining a lot lately, I am really trusting the seal on our doors to keep the water out.",
+  "human_reply": "Yeah flooding is a real problems these days. The weather is crazy! Hopefully you and your house will stay nice and dry.",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 1.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 80,
+  "ed_emotion": "impressed",
+  "situation": "My husband had to repair something for the house and we had to buy a large amount of wood. I was so shocked when I saw him carrying it all in like it was nothing!",
+  "user": "My husband had to repair something and we bought a ton of lumber. He was able to carry so much at once!",
+  "human_reply": "He must be really strong!",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.6262,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.3738,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.6,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 81,
+  "ed_emotion": "impressed",
+  "situation": "I saw a 3 year old boy who can talk 4 languages",
+  "user": "Yesterday i watch on tv a kid who could speak 4 different languages at age 3, i was in shook!",
+  "human_reply": "Wow! How is that even possible?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.6897,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.3103,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.6,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 82,
+  "ed_emotion": "impressed",
+  "situation": "I was recently quite happy with my husband this last weekend. He can amaze me with some of handiness and ability to do so much around the house!",
+  "user": "My husband sure did surprise me with his handiness and hard work around the house last week. He was able to accomplish so much work in a few days!",
+  "human_reply": "k",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.1014,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.8986,
+   "love": 0.0
+  },
+  "dominant": "surprise",
+  "gap": 1.5972,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Mindfulness: encourage noticing the present moment without judgment or self-criticism.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 83,
+  "ed_emotion": "impressed",
+  "situation": "The first time I ever played pool with my friend, we had to play for the table. She ended up beating 5 guys in a row! She",
+  "user": "Some people are just naturals. The first time I played pool with a friend of mine, she had to beat the guy running the table.",
+  "human_reply": "Pool's always a difficult game to pick up. I'm guessing your first time went well?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.5081,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.4919,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.7838,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 84,
+  "ed_emotion": "jealous",
+  "situation": "Ugh, I'm so annoyed. My husband went out with his friends again, the third time this week. I'm exhausted watching my daughter alone all the time.",
+  "user": "Ugh, I'm so annoyed! My husband went out again with his friends, third time this week.",
+  "human_reply": "Is he going out drinking?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 1.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "anger",
+  "gap": 1.9,
+  "rag": [
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Psychoeducation: explaining the neuroscience of emotions reduces shame and normalizes them."
+  ]
+ },
+ {
+  "id": 85,
+  "ed_emotion": "jealous",
+  "situation": "I envy people who can dance really well. Something so graceful about them.",
+  "user": "That is really cool. i bet it felt nice watching those",
+  "human_reply": "Uhm.. yeah, sure. I concur!",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 1.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 86,
+  "ed_emotion": "jealous",
+  "situation": "One time my husband was acting a bit to helpful to a woman we know. He said he was only trying to be nice, but I felt he was being too friendly. Maybe I overreacted.",
+  "user": "Many years ago, we were at a friend's house and one of her friend's was there and she was drunk. My husband was very insistent on helping her, but I felt he was being a bit to 'helpful'. It made me a bit angry!",
+  "human_reply": "Wow. Do think he had bad intentions?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 1.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "anger",
+  "gap": 1.9,
+  "rag": [
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Psychoeducation: explaining the neuroscience of emotions reduces shame and normalizes them."
+  ]
+ },
+ {
+  "id": 87,
+  "ed_emotion": "jealous",
+  "situation": "I was so envious of my friend when she won from a lottery ticket she bought for a buck.",
+  "user": "I was so envious of my friend when she won from a lottery ticket she bought for a buck.",
+  "human_reply": "I bet. How much did she win and did she offer to share?!",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 1.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 88,
+  "ed_emotion": "joyful",
+  "situation": "Holding each of my children for the first time was amazing. I can't think of anything else that produces the type of feelings that it produces.",
+  "user": "Holding each of my children for the first time was amazing.",
+  "human_reply": "I remember that feeling with my daughter, it is indescribable.",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 1.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 89,
+  "ed_emotion": "joyful",
+  "situation": "My friend is so supportive",
+  "user": "I'm so happy to be able to spend time with my best friend. I was not feeling good and she came over and cheered me up",
+  "human_reply": "That's nice of her! It's always good to have friends to fall on",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 1.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 90,
+  "ed_emotion": "joyful",
+  "situation": "When my children were born, it was such a wonderful and amazing occasion for me. It's a happiness beyond words.",
+  "user": "When my children were born, it was a rejoicing time for me. I can't think of a time I felt more happiness.",
+  "human_reply": "Children are a beautiful thing for us parents. What a great memory you have of that.",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 1.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 91,
+  "ed_emotion": "joyful",
+  "situation": "I had finally got to see a baseball game at a stadium. It was amazing how high up we were in the stadium and yet could still see everything perfectly.",
+  "user": "I finally got to see a baseball game live this last week.",
+  "human_reply": "Nice! Who did you go see? Did you catch a homerun?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 1.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 92,
+  "ed_emotion": "lonely",
+  "situation": "I was going to go to the movies with a bunch of friends. But they all bailed on me and now I have to go alone.",
+  "user": "I was going to go to the movies with a bunch of friends. But they all bailed on me and now I have to go alone.",
+  "human_reply": "If the movie is worth it you will never miss them.",
+  "six_de": {
+   "sad": 1.0,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "sad",
+  "gap": 1.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend."
+  ]
+ },
+ {
+  "id": 93,
+  "ed_emotion": "lonely",
+  "situation": "I live by myself. Sometimes it gets tough without anybody around.",
+  "user": "I live alone. Sometimes it can be hard with nobody around.",
+  "human_reply": "That must feel lonely.  You should go out and try to meet some people!",
+  "six_de": {
+   "sad": 1.0,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "sad",
+  "gap": 1.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend."
+  ]
+ },
+ {
+  "id": 94,
+  "ed_emotion": "lonely",
+  "situation": "When my last ex ghosted me after things were going really well, I felt lost. I had no idea what I'd done wrong, so I was forced to assume that it was something to do with my personality. That didn't help matters.",
+  "user": "I felt completely discarded after my last ex ghosted me. We'd been seeing each other for a few months, and everything was fine. Then...nothing.",
+  "human_reply": "Aww, I'm sorry to hear that.  Was it a bad break up or did you part on good terms?",
+  "six_de": {
+   "sad": 1.0,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "sad",
+  "gap": 1.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend."
+  ]
+ },
+ {
+  "id": 95,
+  "ed_emotion": "lonely",
+  "situation": "My girlfriend went on a trip with her friends, and left me alone at home.",
+  "user": "My girlfriend went on a week trip with her friends, and left me alone to fend for myself.",
+  "human_reply": "I am sorry, how have you been passing the time",
+  "six_de": {
+   "sad": 1.0,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "sad",
+  "gap": 1.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend."
+  ]
+ },
+ {
+  "id": 96,
+  "ed_emotion": "nostalgic",
+  "situation": "Back to school time always brings back so many memories of when my kids were going to school. I would cry every year on the first day of school, especially if it was a milestone year.",
+  "user": "Every year when the kids go back to school, it brings back so many memories of when my kids were going to school.",
+  "human_reply": "I know what you mean.  I love to see all the pictures, and think back to how little mine used to be.",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.4702,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.5298,
+   "love": 0.0
+  },
+  "dominant": "surprise",
+  "gap": 0.8596,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Mindfulness: encourage noticing the present moment without judgment or self-criticism.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 97,
+  "ed_emotion": "nostalgic",
+  "situation": "I found an old picture of when my oldest daughter started kindergarten 11 years ago.",
+  "user": "I found an old picture of when my oldest daughter started kindergarten 11 years ago.",
+  "human_reply": "that must be a cute picture",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.1197,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.8803,
+   "love": 0.0
+  },
+  "dominant": "surprise",
+  "gap": 1.5606,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Mindfulness: encourage noticing the present moment without judgment or self-criticism.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 98,
+  "ed_emotion": "nostalgic",
+  "situation": "I was looking back through pictures online of me and my friends years ago.  It made me kind of wish I could be back then for a little while.",
+  "user": "Sometimes I look at old pictures of times in my life and kind of wish I could go back for a while.  Do you ever feel like that?",
+  "human_reply": "Yes I feel like that every time I look at old pictures!",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.5342,
+   "love": 0.4658
+  },
+  "dominant": "surprise",
+  "gap": 1.6,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Mindfulness: encourage noticing the present moment without judgment or self-criticism.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 99,
+  "ed_emotion": "nostalgic",
+  "situation": "I recently spent a long weekend with some old buddies from college. We just drank and goofed off all weekend.",
+  "user": "I recently had a long weekend with some old friends. It was fantastic.",
+  "human_reply": "It must have been fun to catch up with them.",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 1.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 100,
+  "ed_emotion": "prepared",
+  "situation": "I was very confident for my circuits exam",
+  "user": "I recently aced a circuits exam that I was very confident in.",
+  "human_reply": "Good job! You must have worked hard and prepared. Or are you just naturally really smart?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 1.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 101,
+  "ed_emotion": "prepared",
+  "situation": "I battled the crowds at the huge store in town and I won!  The kids are ready for school tomorrow!",
+  "user": "I fought off hordes of people shopping for school stuff all at the same time and I won!  I got everything on their lists!",
+  "human_reply": "Was it like black friday? lol",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 1.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 102,
+  "ed_emotion": "prepared",
+  "situation": "I am going camping this weekend. I got my tent, sleeping bag and tons of food. I think I have everything I need!",
+  "user": "I am going camping this weekend. I got my tent, sleeping bag and tons of food. I think I have everything I need!",
+  "human_reply": "Excellent! Stay hydrated!",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 1.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 103,
+  "ed_emotion": "prepared",
+  "situation": "I had just packed a roadside emergency kit in my car when a snowstorm hit and stranded me on a back road.",
+  "user": "I am so glad that I decided to pack a kit for my car in case of bad winter weather.",
+  "human_reply": "I bet you are, that's some pretty good foresight right there! Did you have to use it this past winter?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 1.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 104,
+  "ed_emotion": "proud",
+  "situation": "So proud of my son! He finally learned how to use a spoon and a fork",
+  "user": "My son is 16 months and he finally learned how to use a spoon and a fork. I've been trying to teach him for a couple of months!",
+  "human_reply": "Amazing! I wish I could see a pic of it!",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.2299,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.7701
+  },
+  "dominant": "love",
+  "gap": 1.3402,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 105,
+  "ed_emotion": "proud",
+  "situation": "When my daughter makes something new, I feel really pleased with her.",
+  "user": "I came home the other day to find that my daughter had made all the beds in the house! She is 6.",
+  "human_reply": "Wow, that's incredible. I don't even make my own bed.",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.4451,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.5549,
+   "love": 0.0
+  },
+  "dominant": "surprise",
+  "gap": 0.9098,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Mindfulness: encourage noticing the present moment without judgment or self-criticism.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 106,
+  "ed_emotion": "proud",
+  "situation": "I felt pleased with myself when I completed my masters degree at nearly 40 years old.",
+  "user": "I recently completed my masters degree in education at almost 40 years old. I feel really pleased with myself.",
+  "human_reply": "Oh My Goodness! How wonderful!!!! That is so awesome! Congratulations.",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 1.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 107,
+  "ed_emotion": "proud",
+  "situation": "Accepted to Engineering program",
+  "user": "I recently got accepted to an Electrical Engineering program at my school.",
+  "human_reply": "That awesome! Congratulations! You should be very proud of yourself!",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 1.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 108,
+  "ed_emotion": "sad",
+  "situation": "I recently said goodbye to a good friend for a while. I love her!",
+  "user": "I recently bid farewell to a good friend. I miss her",
+  "human_reply": "I am sorry for your loss. I hope you can find comfort during this difficult time.",
+  "six_de": {
+   "sad": 1.0,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "sad",
+  "gap": 1.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend."
+  ]
+ },
+ {
+  "id": 109,
+  "ed_emotion": "sad",
+  "situation": "I was so upset when my daughter went in to labor and I couldn't be there. She lives in Indiana and wasn't due for several more months.",
+  "user": "I was really upset when my daughter went into labor and I couldn't be there.",
+  "human_reply": "I'm so sorry but what a joyous occasion.",
+  "six_de": {
+   "sad": 1.0,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "sad",
+  "gap": 1.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend."
+  ]
+ },
+ {
+  "id": 110,
+  "ed_emotion": "sad",
+  "situation": "Last week we had to go to a funeral. It really hit me hard seeing all my grieving friends.",
+  "user": "I had to go to my brother in laws funeral last week.",
+  "human_reply": "Oh no! I am sorry to hear of your loss. Are you taking it ok?",
+  "six_de": {
+   "sad": 0.9347,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0653,
+   "love": 0.0
+  },
+  "dominant": "sad",
+  "gap": 1.6694,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend."
+  ]
+ },
+ {
+  "id": 111,
+  "ed_emotion": "sad",
+  "situation": "One morning my mother came by to get my daughter for school, and told me she saw that my daughter's cat had been hit on the road. He was dead, and I had to tell my daughter. She loved her cat so much, it was very difficult.",
+  "user": "One morning my mother came to my house to pick my daughter up for school and told me she saw my daughter's cat on the road and he had been hit. I had to tell my daughter about the loss of her beloved pet.",
+  "human_reply": "Oh no that is terrible!  How did your daughter take it?",
+  "six_de": {
+   "sad": 1.0,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "sad",
+  "gap": 1.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend."
+  ]
+ },
+ {
+  "id": 112,
+  "ed_emotion": "sentimental",
+  "situation": "I went to a family reunion at my grandparents' house, which I hadn't been to in many years.  I visited with all my relatives and it brought up all sorts of memories from when I was a child.",
+  "user": "I went to a family reunion at my grandparents' house.",
+  "human_reply": "That sounds like fun, how was it?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 1.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 113,
+  "ed_emotion": "sentimental",
+  "situation": "I was just thinking back to the Christmases we used to have at home when I was a youngster. They were such fun, from decorating the tree to a delicious lunch on the big day with family.",
+  "user": "For some reason I've been thinking of our family Christmases back when I was a kid. I so enjoyed decorating the tree, helping my Mom with preparing lunch. And of course, eating Christmas lunch! Fun times.",
+  "human_reply": "i had a similar experience, i miss it too",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 1.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 114,
+  "ed_emotion": "sentimental",
+  "situation": "I always get sad when i think about my dad. He passed away couple years back.",
+  "user": "I always get sad thinking about my dad.",
+  "human_reply": "Oh sorry, did he pass away?",
+  "six_de": {
+   "sad": 1.0,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "sad",
+  "gap": 1.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend."
+  ]
+ },
+ {
+  "id": 115,
+  "ed_emotion": "sentimental",
+  "situation": "Been going through stuff for our move and I just can't get myself to part with some things. My grandma gave me this sewing machines, it's huge but it meant a lot to her so I just can't let it go.",
+  "user": "So we are moving and I'm having trouble letting go of a sewing machine my grandma gave me. Thinking I should keep it.",
+  "human_reply": "Do you get much use out of it, or is it just collection dust?",
+  "six_de": {
+   "sad": 0.2795,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.7205,
+   "love": 0.0
+  },
+  "dominant": "surprise",
+  "gap": 1.6,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Mindfulness: encourage noticing the present moment without judgment or self-criticism.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 116,
+  "ed_emotion": "surprised",
+  "situation": "I got a great gift in the mail yesterday. Someone sent me a pretty vase that I think is gorgeous. There was no note or return address so I don't know who it was from.",
+  "user": "I got a surprise gift in the mail yesterday.",
+  "human_reply": "Wow! What was it?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.3788,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.6212,
+   "love": 0.0
+  },
+  "dominant": "surprise",
+  "gap": 1.0424,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Mindfulness: encourage noticing the present moment without judgment or self-criticism.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 117,
+  "ed_emotion": "surprised",
+  "situation": "I was astonished when the cat came through the window",
+  "user": "My cat jumped through the window in the basement and it was the most shocking, but ultimately underwhelming thing",
+  "human_reply": "hahaha why was it underwhelming?",
+  "six_de": {
+   "sad": 0.4726,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.5274,
+   "love": 0.0
+  },
+  "dominant": "surprise",
+  "gap": 1.6,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Mindfulness: encourage noticing the present moment without judgment or self-criticism.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 118,
+  "ed_emotion": "surprised",
+  "situation": "It was around the time of my 18th birthday and I had mock exams so I couldnt really celebrate it. But my friends threw me a surprise party",
+  "user": "I couldnt celebrate my 18th birthday as I had exams during the time and I felt terrible for it. But my friends threw a surprise party for me and it was the best!",
+  "human_reply": "That's great! How did they surprise you?",
+  "six_de": {
+   "sad": 0.3218,
+   "happy": 0.2387,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.4395,
+   "love": 0.0
+  },
+  "dominant": "surprise",
+  "gap": 1.1226,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Mindfulness: encourage noticing the present moment without judgment or self-criticism.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 119,
+  "ed_emotion": "surprised",
+  "situation": "I woke up the other morning, got ready and drove all the way to work. Just to find out it was a holiday and we had the day off.",
+  "user": "I woke up the other morning, got ready and drove all the way to work. Just to find out it was a holiday and we had the day off.",
+  "human_reply": "Oh man that sucks. I'm so sorry because you could have slept in lol",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 1.0,
+   "love": 0.0
+  },
+  "dominant": "surprise",
+  "gap": 1.8,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Mindfulness: encourage noticing the present moment without judgment or self-criticism.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 120,
+  "ed_emotion": "terrified",
+  "situation": "Honestly, it's probably because I spend too much time on the Creepy subreddit; I should know better. A few nights ago, after reading through a few particularly disturbing threads, I was out smoking a cigarette in the street at 3am. After a few minutes, I saw what looked like a drone flying straight toward me, and I swear my blood went ice cold.",
+  "user": "Ever seen a drone fly at night? It's far creepier than you might imagine at first, especially if it's in the early morning, like 3am or something.",
+  "human_reply": "Does it look like a space ship?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.0,
+   "fear": 0.1737,
+   "anger": 0.0,
+   "surprise": 0.8263,
+   "love": 0.0
+  },
+  "dominant": "surprise",
+  "gap": 1.7,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Mindfulness: encourage noticing the present moment without judgment or self-criticism.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 121,
+  "ed_emotion": "terrified",
+  "situation": "Running from a stranger in the woods when camping.",
+  "user": "One time I was camping out in the woods in California with some friends. I ended up getting lost on my way back to the camping spot in the middle of the night.",
+  "human_reply": "Wow that must have been scary!",
+  "six_de": {
+   "sad": 0.261,
+   "happy": 0.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.739,
+   "love": 0.0
+  },
+  "dominant": "surprise",
+  "gap": 1.6,
+  "rag": [
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Mindfulness: encourage noticing the present moment without judgment or self-criticism.",
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm."
+  ]
+ },
+ {
+  "id": 122,
+  "ed_emotion": "terrified",
+  "situation": "Spiders make me scared to my bones i cannot see them anywhere does not matter if it is in a picture",
+  "user": "i cant get near spiders, even if i see them in pictures they freak me out",
+  "human_reply": "just cause of the way they look or you had an incident involving one?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.0,
+   "fear": 0.1945,
+   "anger": 0.8055,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "anger",
+  "gap": 1.8,
+  "rag": [
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Psychoeducation: explaining the neuroscience of emotions reduces shame and normalizes them."
+  ]
+ },
+ {
+  "id": 123,
+  "ed_emotion": "terrified",
+  "situation": "I once walked alone in the woods at night. I was so scared.",
+  "user": "I went walking in the woods one night. It was pretty scary out there",
+  "human_reply": "Did anything happen?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.0,
+   "fear": 1.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "fear",
+  "gap": 1.9,
+  "rag": [
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Psychoeducation: explaining the neuroscience of emotions reduces shame and normalizes them."
+  ]
+ },
+ {
+  "id": 124,
+  "ed_emotion": "trusting",
+  "situation": "My husband wanted me to put on a blindfold and follow him the other night. He led me somewhere outside and then took it off and showed me a beautiful sunset lit dinner table. I will never question him again!",
+  "user": "My husband asked me to put on a blindfold the other night and he led me outside! I was so scared at first",
+  "human_reply": "I bet that was scary. Did he surprise you with something?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.0,
+   "fear": 1.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "fear",
+  "gap": 1.9,
+  "rag": [
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Psychoeducation: explaining the neuroscience of emotions reduces shame and normalizes them."
+  ]
+ },
+ {
+  "id": 125,
+  "ed_emotion": "trusting",
+  "situation": "I was down to my last $400, and we had a bicycle trip planned. My buddy asked me to give him all of it to print some bootleg concert posters. We netted $2000 a piece.",
+  "user": "Man there aren't many people I would give my last couple hundred dollars to, with one notable exception.",
+  "human_reply": "Hm, who might that be?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.0478,
+   "fear": 0.0,
+   "anger": 0.9522,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "anger",
+  "gap": 1.8044,
+  "rag": [
+   "Pacing technique: match the user's emotional tone first, then gradually shift toward calm.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions.",
+   "Psychoeducation: explaining the neuroscience of emotions reduces shame and normalizes them."
+  ]
+ },
+ {
+  "id": 126,
+  "ed_emotion": "trusting",
+  "situation": "My intuition has led me into some situations that had I only used my head, I might have missed out on. I'm a big believer in listening to your \"gut\".",
+  "user": "I'm a big believer in listening to your gut. Sometimes I might wonder where my intuition is leading me, but it always seems to be spot on.",
+  "human_reply": "I agree, someimes we just know",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 1.0,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.0,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.8,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ },
+ {
+  "id": 127,
+  "ed_emotion": "trusting",
+  "situation": "I let my daughter ride her skateboard in the road by her self the other day. I was still close by watching, but I think she is pretty good at looking out for cars on her own.",
+  "user": "I let my daughter ride in the road by herself on her skateboard the other day.",
+  "human_reply": "Oh wow.  How did she do?",
+  "six_de": {
+   "sad": 0.0,
+   "happy": 0.6187,
+   "fear": 0.0,
+   "anger": 0.0,
+   "surprise": 0.3813,
+   "love": 0.0
+  },
+  "dominant": "happy",
+  "gap": 0.6,
+  "rag": [
+   "Behavioral activation helps depression: encourage small, manageable enjoyable activities.",
+   "Self-compassion: encourage treating oneself as kindly as one would treat a good friend.",
+   "Active listening: reflect feelings back without judgment, advice, or premature solutions."
+  ]
+ }
+]

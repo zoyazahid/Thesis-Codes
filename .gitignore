@@ -1,0 +1,10 @@
+# Licensed DAIC-WOZ material and everything derived per session must stay private
+pipeline_B_plus/data/
+pipeline_B_plus/cache/
+pipeline_B_plus/turns/
+pipeline_B_plus/results/
+pipeline_B/data/
+pipeline_B/results/
+__pycache__/
+*.pyc
+.env

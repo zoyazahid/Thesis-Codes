@@ -1,0 +1,17 @@
+# Versions used to produce the thesis results (CPU steps reproduce exactly with these).
+# On Colab keep the pre-installed torch; install the rest with: pip install -r requirements.txt
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+pandas==3.0.5
+numpy==2.5.3
+scipy==1.18.1
+matplotlib==3.11.2
+pyarrow==26.0.1
+transformers==5.23.0
+sentence-transformers==6.3.0
+huggingface_hub==2.4.0
+bert-score==0.3.13
+accelerate==1.16.0
+peft==0.21.3
+# GPU steps only:
+bitsandbytes
